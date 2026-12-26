@@ -1,6 +1,10 @@
 version = 1
 revision = 5
 requires-python = ">=3.13"
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version < '3.15'",
+]
 
 [[package]]
 name = "certifi"
@@ -137,19 +141,19 @@ wheels = [
 
 [[package]]
 name = "pyqt5"
-version = "5.15.11"
+version = "5.15.12"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyqt5-qt5" },
     { name = "pyqt5-sip" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/07/c9ed0bd428df6f87183fca565a79fee19fa7c88c7f00a7f011ab4379e77a/PyQt5-5.15.11.tar.gz", hash = "sha256:fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52", size = 3216775, upload-time = "2024-07-19T08:39:57.756Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e7/40/1439b8ee419f40039fd2a4aaf2310ee5cab549cb2a69d81bce99f5daa9af/pyqt5-5.15.12.tar.gz", hash = "sha256:e91b0e96f8efbf93b1f6ea18b354e453aab2b969d975da35440f3a79a11b46f8", size = 3235518, upload-time = "2026-12-22T18:05:34.687Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/11/64/42ec1b0bd72d87f87bde6ceb6869f444d91a2d601f2e67cd05febc0346a1/PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl", hash = "sha256:c8b03dd9380bb13c804f0bdb0f4956067f281785b5e12303d529f0462f9afdc2", size = 6579776, upload-time = "2024-07-19T08:39:19.775Z" },
-    { url = "https://files.pythonhosted.org/packages/49/f5/3fb696f4683ea45d68b7e77302eff173493ac81e43d63adb60fa760b9f91/PyQt5-5.15.11-cp38-abi3-macosx_11_0_x86_64.whl", hash = "sha256:6cd75628f6e732b1ffcfe709ab833a0716c0445d7aec8046a48d5843352becb6", size = 7016415, upload-time = "2024-07-19T08:39:32.977Z" },
-    { url = "https://files.pythonhosted.org/packages/b4/8c/4065950f9d013c4b2e588fe33cf04e564c2322842d84dbcbce5ba1dc28b0/PyQt5-5.15.11-cp38-abi3-manylinux_2_17_x86_64.whl", hash = "sha256:cd672a6738d1ae33ef7d9efa8e6cb0a1525ecf53ec86da80a9e1b6ec38c8d0f1", size = 8188103, upload-time = "2024-07-19T08:39:40.561Z" },
-    { url = "https://files.pythonhosted.org/packages/f3/f0/ae5a5b4f9b826b29ea4be841b2f2d951bcf5ae1d802f3732b145b57c5355/PyQt5-5.15.11-cp38-abi3-win32.whl", hash = "sha256:76be0322ceda5deecd1708a8d628e698089a1cea80d1a49d242a6d579a40babd", size = 5433308, upload-time = "2024-07-19T08:39:46.932Z" },
-    { url = "https://files.pythonhosted.org/packages/56/d5/68eb9f3d19ce65df01b6c7b7a577ad3bbc9ab3a5dd3491a4756e71838ec9/PyQt5-5.15.11-cp38-abi3-win_amd64.whl", hash = "sha256:bdde598a3bb95022131a5c9ea62e0a96bd6fb28932cc1619fd7ba211531b7517", size = 6865864, upload-time = "2024-07-19T08:39:53.572Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/d2/a89a0e7d22ee103db643b546e9770edb84970e01d4181e9c279869431a9a/pyqt5-5.15.12-cp310-abi3-macosx_10_15_x86_64.whl", hash = "sha256:a2aee998cce6213129b72401519d16fa412fe430edb7403a97e19397ccc8bbed", size = 7076321, upload-time = "2026-12-22T18:05:11.184Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/6f/c9908e06d3691779c08907dd848225bd2a4d481c5d6854b83aca4c345355/pyqt5-5.15.12-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:a6897e67aea79202a134e970ebb36523eb98373a77b08b7ce2d716383c84c8a8", size = 6625469, upload-time = "2026-12-22T18:05:15.026Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/66/93c57178b8f1e3f5c4af091f9558b422b4fd4f8ccb17defc47a8f8336ab2/pyqt5-5.15.12-cp310-abi3-manylinux_2_17_x86_64.whl", hash = "sha256:c1330747b01ea5b25cc70d8492a09da0f23385346a3c6c45a47c9a97af28b642", size = 8222595, upload-time = "2026-12-22T18:05:19.863Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/74/592e14df536439f99730bcfa364716c2bbd2a4cb2a12fd078bcde1e1f88a/pyqt5-5.15.12-cp310-abi3-win32.whl", hash = "sha256:add754f3b906fd693a169bdac879591a01079773c64adbf8d7b3e14aa9926ee5", size = 5582952, upload-time = "2026-12-22T18:05:31.278Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/1b/c0a9b4321238320be6be27e88ebcd0c590156344a2191bc87f7be808db15/pyqt5-5.15.12-cp310-abi3-win_amd64.whl", hash = "sha256:73d8f055b00c0d4f7b7293027f8d43891d5ecde595bf7cf16c6cd774715af93d", size = 7139680, upload-time = "2026-12-22T18:05:25.926Z" },
 ]
 
 [[package]]
@@ -247,6 +251,9 @@ wheels = [
 name = "xiaomi-flashable-firmware-creator"
 version = "2.3.4"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version < '3.15'",
+]
 dependencies = [
     { name = "remotezip" },
 ]
@@ -256,12 +263,28 @@ wheels = [
 ]
 
 [[package]]
+name = "xiaomi-flashable-firmware-creator"
+version = "2.4.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+]
+dependencies = [
+    { name = "remotezip" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b4/1e/af66a8a5bbd484a2ed188b9c2e899ac9be5f83d8414d1b04dc0c4635238f/xiaomi_flashable_firmware_creator-2.4.0.tar.gz", hash = "sha256:1db781776b9f22d68c60f05492bfe9368382fd08715794a0ea7cc176a3dbc1d2", size = 138892, upload-time = "2026-12-22T14:47:18.575Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/65/40/7097b1e524ccec9dc6db502e8910c296e80d5e2fa1596b017d4a2bff714d/xiaomi_flashable_firmware_creator-2.4.0-py3-none-any.whl", hash = "sha256:5d14e693ac2c423f4564fd213179242e76d7d0276b2915a3818f028e77f05f9b", size = 159598, upload-time = "2026-12-22T14:47:17.519Z" },
+]
+
+[[package]]
 name = "xiaomi-flashable-firmware-creator-gui"
 version = "2.3.20"
 source = { editable = "." }
 dependencies = [
     { name = "pyqt5" },
-    { name = "xiaomi-flashable-firmware-creator" },
+    { name = "xiaomi-flashable-firmware-creator", version = "2.3.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.15'" },
+    { name = "xiaomi-flashable-firmware-creator", version = "2.4.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.15'" },
 ]
 
 [package.dev-dependencies]
